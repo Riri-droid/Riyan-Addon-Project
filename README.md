@@ -167,10 +167,3 @@ python3 app.py
 
 ---
 
-## License
-These projects are for educational purposes.
-
----
-
-## Author
-Created as part of a Python Flask web development learning project.
